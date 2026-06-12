@@ -6,22 +6,9 @@
       "email": "admin@pawnest.com",
       "password": "admin123",
       "role": "admin"
-    },
-    {
-      "id": "2",
-      "name": "Kundana",
-      "email": "kundana@gmail.com",
-      "password": "123456",
-      "role": "customer"
-    },
-    {
-      "name": "divya",
-      "email": "divya@gmail.com",
-      "password": "1234",
-      "role": "customer",
-      "id": "pBdmWzb"
     }
   ],
+
   "pets": [
     {
       "id": "1",
@@ -31,119 +18,14 @@
       "age": 2,
       "gender": "Male",
       "location": "Hyderabad",
-      "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=900&q=80",
-      "description": "Bruno is a friendly, playful and affectionate dog who enjoys walks and family time.",
-      "vaccinated": "Yes",
+      "image": "https://images.unsplash.com/photo-1552053831-71594a27632d",
+      "description": "Friendly and playful dog looking for a loving home.",
+      "vaccinated": true,
       "adoptionStatus": "Available",
       "ownerId": "2",
-      "ownerName": "Kundana",
-      "createdAt": "2026-06-01T10:00:00.000Z"
-    },
-    {
-      "id": "2",
-      "name": "Luna",
-      "type": "Cat",
-      "breed": "Persian",
-      "age": 1,
-      "gender": "Female",
-      "location": "Visakhapatnam",
-      "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=900&q=80",
-      "description": "Luna is a calm and gentle indoor cat who loves quiet spaces and soft toys.",
-      "vaccinated": "Yes",
-      "adoptionStatus": "Available",
-      "ownerId": "2",
-      "ownerName": "Kundana",
-      "createdAt": "2026-06-02T10:00:00.000Z"
-    },
-    {
-      "id": "3",
-      "name": "Max",
-      "type": "Dog",
-      "breed": "Beagle",
-      "age": 3,
-      "gender": "Male",
-      "location": "Bengaluru",
-      "image": "https://images.unsplash.com/photo-1505628346881-b72b27e84530?auto=format&fit=crop&w=900&q=80",
-      "description": "Max is an energetic Beagle who is social, curious and ready for a caring home.",
-      "vaccinated": "Yes",
-      "adoptionStatus": "Available",
-      "ownerId": "2",
-      "ownerName": "Kundana",
-      "createdAt": "2026-06-03T10:00:00.000Z"
-    },
-    {
-      "id": "4",
-      "name": "Coco",
-      "type": "Rabbit",
-      "breed": "Holland Lop",
-      "age": 1,
-      "gender": "Female",
-      "location": "Chennai",
-      "image": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=900&q=80",
-      "description": "Coco is a sweet rabbit who enjoys fresh greens, gentle handling and a peaceful home.",
-      "vaccinated": "No",
-      "adoptionStatus": "Pending",
-      "ownerId": "2",
-      "ownerName": "Kundana",
-      "createdAt": "2026-06-04T10:00:00.000Z"
-    },
-    {
-      "id": "5",
-      "name": "Milo",
-      "type": "Cat",
-      "breed": "Indian Shorthair",
-      "age": 2,
-      "gender": "Male",
-      "location": "Kuala Lumpur",
-      "image": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=900&q=80",
-      "description": "Milo is independent but affectionate and enjoys sunny windows and playful evenings.",
-      "vaccinated": "Yes",
-      "adoptionStatus": "Available",
-      "ownerId": "2",
-      "ownerName": "Kundana",
-      "createdAt": "2026-06-05T10:00:00.000Z"
-    },
-    {
-      "id": "6",
-      "name": "Rio",
-      "type": "Bird",
-      "breed": "Cockatiel",
-      "age": 2,
-      "gender": "Male",
-      "location": "Hyderabad",
-      "image": "https://images.unsplash.com/photo-1522926193341-e9ffd686c60f?auto=format&fit=crop&w=900&q=80",
-      "description": "Rio is a cheerful cockatiel who responds well to attention and enjoys a calm environment.",
-      "vaccinated": "No",
-      "adoptionStatus": "Pending",
-      "ownerId": "2",
-      "ownerName": "Kundana",
-      "createdAt": "2026-06-06T10:00:00.000Z"
+      "ownerName": "vamsi"
     }
   ],
-  "adoptionRequests": [
-    {
-      "petId": "4",
-      "petName": "Coco",
-      "petImage": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=900&q=80",
-      "userId": "pBdmWzb",
-      "customerName": "divya",
-      "customerEmail": "divya@gmail.com",
-      "reason": "found them cute",
-      "status": "Pending",
-      "requestedAt": "2026-06-12T09:26:36.297Z",
-      "id": 1
-    },
-    {
-      "petId": "6",
-      "petName": "Rio",
-      "petImage": "https://images.unsplash.com/photo-1522926193341-e9ffd686c60f?auto=format&fit=crop&w=900&q=80",
-      "userId": "pBdmWzb",
-      "customerName": "divya",
-      "customerEmail": "divya@gmail.com",
-      "reason": "found them cute",
-      "status": "Pending",
-      "requestedAt": "2026-06-12T09:26:36.368Z",
-      "id": 2
-    }
-  ]
+
+  "adoptionRequests": []
 }
