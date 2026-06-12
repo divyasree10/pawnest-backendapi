@@ -6,9 +6,15 @@
       "email": "admin@pawnest.com",
       "password": "admin123",
       "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "vamsi",
+      "email": "vamsi@gmail.com",
+      "password": "123456",
+      "role": "user"
     }
   ],
-
   "pets": [
     {
       "id": "1",
@@ -24,8 +30,82 @@
       "adoptionStatus": "Available",
       "ownerId": "2",
       "ownerName": "vamsi"
+    },
+    {
+      "id": "2",
+      "name": "Luna",
+      "type": "Cat",
+      "breed": "Persian Cat",
+      "age": 1,
+      "gender": "Female",
+      "location": "Bengaluru",
+      "image": "https://images.unsplash.com/photo-1573865526739-10659fec78a5",
+      "description": "Calm and affectionate cat looking for a peaceful home.",
+      "vaccinated": true,
+      "adoptionStatus": "Available",
+      "ownerId": "2",
+      "ownerName": "vamsi"
+    },
+    {
+      "id": "3",
+      "name": "Max",
+      "type": "Dog",
+      "breed": "Beagle",
+      "age": 3,
+      "gender": "Male",
+      "location": "Chennai",
+      "image": "https://images.unsplash.com/photo-1505628346881-b72b27e84530",
+      "description": "Active and friendly Beagle who enjoys outdoor walks.",
+      "vaccinated": true,
+      "adoptionStatus": "Available",
+      "ownerId": "2",
+      "ownerName": "vamsi"
+    },
+    {
+      "id": "4",
+      "name": "Coco",
+      "type": "Rabbit",
+      "breed": "Mini Lop",
+      "age": 1,
+      "gender": "Female",
+      "location": "Pune",
+      "image": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308",
+      "description": "Gentle rabbit suitable for a caring family.",
+      "vaccinated": true,
+      "adoptionStatus": "Available",
+      "ownerId": "2",
+      "ownerName": "vamsi"
+    },
+    {
+      "id": "5",
+      "name": "Rocky",
+      "type": "Dog",
+      "breed": "Labrador Retriever",
+      "age": 4,
+      "gender": "Male",
+      "location": "Mumbai",
+      "image": "https://images.unsplash.com/photo-1518717758536-85ae29035b6d",
+      "description": "Loyal Labrador with a friendly and calm nature.",
+      "vaccinated": true,
+      "adoptionStatus": "Available",
+      "ownerId": "2",
+      "ownerName": "vamsi"
+    },
+    {
+      "id": "6",
+      "name": "Milo",
+      "type": "Cat",
+      "breed": "British Shorthair",
+      "age": 2,
+      "gender": "Male",
+      "location": "Delhi",
+      "image": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131",
+      "description": "Playful indoor cat who enjoys attention and quiet spaces.",
+      "vaccinated": true,
+      "adoptionStatus": "Available",
+      "ownerId": "2",
+      "ownerName": "vamsi"
     }
   ],
-
   "adoptionRequests": []
 }
